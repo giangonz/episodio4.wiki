@@ -1,3 +1,0 @@
-# Elaboremos un modelo económico para Puerto Rico en la era digital.
-
-...
