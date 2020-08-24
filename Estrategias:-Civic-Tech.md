@@ -1,0 +1,10 @@
+Las aportaciones de la comunidad cívica podrían multiplicarse teniendo un efecto significativo y sin precedentes en este momento de nuestra historia.  Aquí esta la oportunidad para potenciar el futuro de nuevos empresarios innovadores.  Debemos encontrar maneras de que puedan encontrar modelos de negocio viables y desarrollarse para generar prosperidad. Debe ser consecuencia la creación de empresas y servicios derivados de estas oportunidades. Lo importante es reconocer que existen comunidades en la industria tecnológica y digital que pueden aportar un valor sin precedentes al país y debemos evaluar medidas para potenciarlo.  En los 12 puntos presentados por la Cámara de Comercio para promover la actividad económica en Puerto Rico mencionan, y cito: “ACELERAR la reglamentación y programas para viabilidad nuevos sectores económicos tales como la innovación tecnológica y los Start Ups.”  Aquí está la ruta a seguir para tomar acción sobre este punto. 
+
+## Puntos de Acción 
+
+* Trabajar una visión y misión de interacción con la comunidad cívica-digital.
+* Diseñar modelos de contratación cívica para fomentar la participación de programadores individuales. 
+* Definir el valor que puedan agregar en contribución a proyectos abiertos.
+* Proveer acceso claro de colaboración - Todos necesitan estar en el mismo campo, con acceso a las mismas herramientas y oportunidades.  Si ciertos grupos no pueden acceder a ciertas herramientas, la ejecución será limitada.  
+* Establecer un proceso sencillo de ‘peer review’ - Un proceso que facilite determinar la calidad de una aportación basado en el mérito del individuo y su contribución.  El trabajo se mide por la calidad del mismo, irrespectivo de quien es y de dónde viene, aunque debe haber una preferencia por el trabajo local. 
+* Presentar oportunidades equitativas para asegurar que todos tengan la oportunidad de poder contribuir
