@@ -6,7 +6,7 @@ En el caso del Gobierno Central, hay que trabajar sobre diversos componentes de 
 * Equipos internos que pongan la organización por encima de las ganancias de un ente privado.   
 * Capacidad de reusar componentes y aplicativos para fines similares. Esto fomenta la apertura y colaboración con organizaciones e individuos con interés cívico. 
 
-##Próximos Pasos
+## Próximos Pasos
 
 Listamos las siguientes acciones e invitamos a líderes del sector público, privado y la comunidad cívica a elaborar planes de trabajo hacia estos fines:
 
